@@ -1,7 +1,6 @@
 # SERVER-SIDE
 
 .ipynb_checkpoints/
-.env
 venv
 __pycache__/
 csv_data_files/
@@ -17,7 +16,6 @@ server/downloads
 presentations/
 *.zip
 .ipynb_checkpoints/
-.env
 venv
 __pycache__/
 csv_data_files/
@@ -47,7 +45,6 @@ node_modules
 dist
 dist-ssr
 *.local
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -58,3 +55,7 @@ dist-ssr
 *.sw?
 *.zip
 *.rar
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
